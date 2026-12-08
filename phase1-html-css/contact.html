@@ -1,34 +1,35 @@
 <!DOCTYPE html>
-<html lang="jp">
+<html lang="ja">
 <head>
     <meta charset= "utf-8">
     <title>お問い合わせ</title>
 
 </head>
 <body>
-    <h1>お問い合わせ</h1>
-    <label for="name">お名前</label>
-    <br>
-    <input type="text" id="name" name="name">
-    <br><br>
-    <label for="email">メールアドレス</label>
-    <br>
-    <input type="email" id="email" name="email">
-    <br><br>
-    <label for ="purpose">お問い合わせの種類</label>
-    <br>
-    <select id="purpose">お問い合わせの種類>
-        <option value="question">質問</option>
-        <option value="request">要望</option>
-        <option value="other">その他</option>
-    </select>
-    <br><br>
-    <label for="message">お問い合わせ内容</label>
-    <br>
-    <textarea id="message" name="message" rows="5"></textarea>
-    <br><br>
-    <button type="submit">送信する</button> 
-
+    <form>
+        <h1>お問い合わせ</h1>
+        <label for="name">お名前</label>
+        <br>
+        <input type="text" id="name" name="name">
+        <br><br>
+        <label for="email">メールアドレス</label>
+        <br>
+        <input type="email" id="email" name="email">
+        <br><br>
+        <label for ="purpose">お問い合わせの種類</label>
+        <br>
+        <select id="purpose">お問い合わせの種類>
+            <option value="question">質問</option>
+            <option value="request">要望</option>
+            <option value="other">その他</option>
+        </select>
+        <br><br>
+        <label for="message">お問い合わせ内容</label>
+        <br>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <br><br>
+        <button type="submit">送信する</button> 
+    </form>
 
 </body>
 
