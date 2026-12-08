@@ -22,3 +22,31 @@ img {
     border: solid 5px #000000;
     margin: 50px;
 }
+
+.main {
+    display: flex;
+    gap:16px;
+    justify-content: space-between;
+}
+
+.sidebar {
+    background-color: #ffcccc;
+    width: 200px;
+}
+
+.article {
+    background-color: #ccffcc;
+    flex: 1;
+}
+
+.header {
+    background-color: #ccccff;
+    padding: 16px;
+    text-align: center;
+}
+
+.footer {
+    background-color: #ccccff;
+    padding: 16px;
+    text-align: center;
+}
