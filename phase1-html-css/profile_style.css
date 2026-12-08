@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.header {
+    background-color: gray;
+    border: solid 2px black;
+    padding: 20px;
+    width:100%;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.main {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.sidebar {
+    background-color: lightgray;
+    width: 20%;
+    padding: 20px;
+    border: solid 2px black;
+}
+
+.content {
+    background-color: lightblue;
+    flex: 1;
+    padding: 20px;
+    border: solid 2px black;
+}
+
+.footer {
+    background-color: gray;
+    border: solid 2px black;
+    width:100%;
+    padding: 20px;;
+    margin-top: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+}
