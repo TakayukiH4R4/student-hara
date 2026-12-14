@@ -1,6 +1,4 @@
 console.log("準備OK");
-const message = "ここまで動いています";
-console.log(message);
 
 const title = document.getElementById("title");
 
@@ -28,3 +26,27 @@ list.appendChild(item);
 //要素を削除する
 const notice = document.getElementById("notice");
 notice.remove();
+
+//クリックイベントを作成する
+const button = document.getElementById("changeBtn");
+const message = document.getElementById("message");
+
+let i = 0;
+
+button.addEventListener("click", function(){
+    i++;
+        if (i % 2 === 1) {
+        message.textContent = "ボタンが押されました";
+        } else {
+            message.textContent = "まだ押されていません";
+        }
+
+    //ボタンが押されたらメッセージを変更する処理(トグル式にしてみた)
+});
+
+const input = document.getElementById("nameInput");
+const counter = document.getElementById("counter");
+
+input.addEventListener("input", function() {
+    counter.textContent = input.value.length + " 文字";
+});
